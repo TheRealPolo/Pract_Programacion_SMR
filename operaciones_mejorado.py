@@ -1,5 +1,5 @@
-def pedir_numero(a):
-    return float(input(a))
+def pedir_numero(numero):
+    return float(input(numero))
 
 
 def suma(a, b):
@@ -17,10 +17,10 @@ def division(a, b):
     return a / b
 
 def imprimir_resultados():
-    print(f"Suma: {suma(a, b)}")
-    print(f"Resta: {resta(a, b)}")
-    print(f"Multiplicación: {multiplicacion(a, b)}")
-    print(f"División: {division(a, b)}")
+    print(f"|+|Suma: {suma(a, b)}")
+    print(f"|-|Resta: {resta(a, b)}")
+    print(f"|*|Multiplicación: {multiplicacion(a, b)}")
+    print(f"|/|División: {division(a, b)}")
 
 
 #EL MAIN
